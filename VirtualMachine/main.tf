@@ -2,11 +2,11 @@
 
 #   name                = "nic-sasta-vm"
 #   location            = "centralindia"
-#   resource_group_name = "rike-rg-1"
+#   resource_group_name = "ram-rg-1"
 
 #   ip_configuration {
 #     name                          = "ipconfig-sasta-vm"
-#     subnet_id                     = "/subscriptions/5b9f49a3-8bda-49fa-88c0-baf31ef2f4f3/resourceGroups/rike-rg-1/providers/Microsoft.Network/virtualNetworks/rike-vnet-1/subnets/sub-1-vnet1"
+#     subnet_id                     = "/subscriptions/5b9f49a3-8bda-49fa-88c0-baf31ef2f4f3/resourceGroups/ram-rg-1/providers/Microsoft.Network/virtualNetworks/ram-vnet-1/subnets/sub-1-vnet1"
 #     private_ip_address_allocation = "Dynamic"
 #   }
 # }
@@ -15,7 +15,7 @@
 
 #   name                = "sasta-vm"
 #   location            = "centralindia"
-#   resource_group_name = "rike-rg-1"
+#   resource_group_name = "ram-rg-1"
 
 #   network_interface_ids = [azurerm_network_interface.nic.id]
 
